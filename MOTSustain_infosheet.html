@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Participant Information – Investigating the effect of time-on-task on visual attention</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root {
+  --ljmu-blue: #00205B;
+  --ljmu-green: #2CD5C4;
+  --ljmu-light-blue: #DBE2E9;
+  --ljmu-steel: #333333;
+  --border-soft: #dcdcdc;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", Arial, sans-serif;
+  line-height: 1.65;
+  background: #ffffff;
+  color: var(--ljmu-steel);
+}
+
+header.pis-header {header.p: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  background: var(--ljmu-blue);
+  color: white;
+  padding: 2.5rem 1.5rem;
+}
+
+.pis-logo {
+	display: flex;
+  max-width: 140px;
+  height: auto;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.pis-header-text h2 {
+  margin: 0 0 0.4rem 0;
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  font-size: 1.8rem;
+}
+
+.pis-header-text h3 {
+  margin: 0;
+  font-weight: 400;
+  font-size: 1.1rem;
+}
+
+/* Mobile layout */
+@media (max-width: 640px) {
+  header.pis-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pis-logo {
+    max-width: 160px;
+    margin-bottom: 1rem;
+	margin-left: auto;
+	margin-right: auto;
+  }
+}
+  display: flex;
+
+
+header h1 {
+  margin: 0 0 0.75rem 0;
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 0.25rem 0;
+}
+
+main {
+  max-width: 920px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem 3rem;
+}
+
+details {
+  border: 1px solid var(--border-soft);
+  border-radius: 6px;
+  margin-bottom: 1.1rem;
+  background: #ffffff;
+}
+
+summary {
+  cursor: pointer;
+  padding: 1.1rem 1.5rem;
+  font-weight: 600;
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  color: var(--ljmu-blue);
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::after {
+  content: "▾";
+  float: right;
+  color: var(--ljmu-green);
+  transition: transform 0.2s ease;
+}
+
+details[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.section-content {
+  padding: 0.25rem 1.5rem 1.4rem;
+  border-top: 1px solid var(--border-soft);
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+li {
+  margin: 0.45rem 0;
+}
+
+footer {
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid var(--ljmu-light-blue);
+  font-size: 0.95rem;
+}
+
+
+
+/* Base image behavior: inline-capable */
+.section-content img {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+/* Align the *group* via Quill paragraph alignment */
+.ql-align-center {
+  text-align: center;
+}
+
+.ql-align-right {
+  text-align: right;
+}
+
+.ql-align-left {
+  text-align: left;
+}
+
+
+
+
+/* =======================
+   Print styles
+   ======================= */
+@media print {
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  /* Keep branded header, but don't let it orphan */
+  header.pis-header {
+    page-break-after: avoid;
+    margin-bottom: 1.5rem;
+  }
+
+  .pis-logo {
+    max-width: 120px;
+  }
+
+  /* EXPAND ALL DETAILS (JS handles open state) */
+  details {
+    border: none;
+    break-inside: auto;
+    page-break-inside: auto;
+    font-size: 0.9rem;
+  }
+
+  /* SUMMARIES = SAFE BREAK LOCATIONS */
+  summary {
+    cursor: default;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  /* Browser MAY break before summaries if needed */
+  details:not(:first-of-type) > summary {
+    break-before: auto;
+    page-break-before: auto;
+  }
+
+  /* Hide UI affordances */
+  summary::after {
+    display: none;
+  }
+
+  footer {
+    page-break-before: avoid;
+    margin-top: 2rem;
+  }
+
+  a {
+    color: black;
+    text-decoration: underline;
+  }
+  
+  
+.section-content img {
+    page-break-inside: avoid;
+  }
+
+  
+}
+
+
+</style>
+</head>
+
+<body>
+
+
+<header class="pis-header">
+  <img
+    class="pis-logo"
+    src="https://www.ljmu.ac.uk/-/media/ljmu/logos/ljmulogowhite.png"
+    alt="Liverpool John Moores University logo"
+  />
+
+  <div class="pis-header-text">
+    <h2>Investigating the effect of time-on-task on visual attention</h2>
+    <h3>Participant Information</h3>
+    <p><strong>Research Ethics Committee Reference:</strong> </p>
+  </div>
+</header>
+
+<main>
+
+
+<details id="section-5ff7efc1-5043-4001-9d0c-1aaea4437e4f" open>
+  <summary>Introduction</summary>
+  <div class="section-content">
+    <p class="ql-align-center"><img src="data:application/octet-stream;base64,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"></p><h2 class="ql-align-center">Investigating the effect of time-on-task on visual attention</h2><p class="ql-align-center"><strong>PARTICIPANT INFORMATION SHEET</strong></p><p>You have been invited to take part in a research project. Before you decide, it is important for you to understand why the project is taking place and what it will involve. Please take time to read the following information and discuss with others if you wish. Ask us if there is anything that is not clear or if you would like more information. Take time to decide whether you wish to take part.</p>
+  </div>
+</details>
+<details id="section-1cc3d036-e2f8-4170-aa57-383a80599d3e">
+  <summary>Why is the project being conducted?</summary>
+  <div class="section-content">
+    <p>This project is being carried out to further understand sustained attention and fluctuations of attention to multiple objects in our environment while filtering out distractions. The project also looks at how attention and arousal change over a prolonged period. The study uses EEG (electroencephalogram), which is a non-invasive technique for recording electrical activity in the brain. This project is important as little is known about the neural activity associated with prolonged attentional tasks; this will help further understanding of the human brain and attentiveness. This project is conducted as part of two postgraduate degrees.</p>
+  </div>
+</details>
+<details id="section-a48a6c89-8941-435a-9f49-8dd217fd761c">
+  <summary>Why have I been invited to take part?</summary>
+  <div class="section-content">
+    <p>You have been identified as a potential participant because you responded to the SONA announcement, research participant panel newsletter, social media advertisement or agreed to be contacted during a face-to-face conversation.</p>
+  </div>
+</details>
+<details id="section-503161ee-f0c0-4840-a8d2-0623d515af1a">
+  <summary>You should only take part if</summary>
+  <div class="section-content">
+    <p>You are 18 years or older</p><p>Have normal or corrected vision.</p><p>You must not take part if any of the following conditions apply to you:</p><ul><li>You have a history of epileptic seizures</li><li>You have a history of migraines</li></ul><p>This is because the study involves observing flickering images for around 30 minutes with short breaks; This project aims to recruit up to 80 participants.</p>
+  </div>
+</details>
+<details id="section-c0bb26b9-6c86-4459-8f28-e13695efaa6a">
+  <summary>Do I have to take part?</summary>
+  <div class="section-content">
+    <p>No. It is up to you whether you decide to take part. You can ask questions about the project before deciding whether to take part. You can stop being part of the project at any time, without giving a reason. You may withdraw from the project by informing the researcher, who will be present throughout the experiment, and the session will end immediately. However, data will remain anonymous, therefore after you have been debriefed and left, we will be unable to identify your data and unable to remove it from the study.</p>
+  </div>
+</details>
+<details id="section-cafb9ae1-3099-4fa8-bfb2-6c4ddf59ee57">
+  <summary>What will happen to me if I take part?</summary>
+  <div class="section-content">
+    <p>You will arrive at the lab where we will explain the experimental procedure and equipment to you and show you the room you will complete the experiment in. We will then invite you to ask any questions before starting the experiment. We will ask you to sign a consent form and will give you a copy. Please consider retaining a copy of the record of consent for your future reference. Then, we will fit the electroencephalography (EEG) cap and electrodes to your head and face. This will involve adding small amounts of conductive gel to your skin; you may feel a brief cold sensation upon application. The gel is easy to wash out of your hair, and you will be provided with shower facilities at the end of the session. EEG electrodes record electric activity that exists in your brain, you will not feel the recording beyond the presence of the electrodes on your head and face.</p><p>Once the EEG cap is fitted, you will be asked to complete a visual attention task, you will be presented with a screen on which 8 flickering circles will appear. You will be asked to track 4 of these circles ‘targets’ whilst 4 other circles ‘distractors’ will move around the screen. At the beginning of each trial, the targets will have a thick outline indicate you are to track those circles. The circles will move around, at every minute of the task, you will be asked to indicate if the circle is a target or a distractor. At each minute you will have a 15-second break. Once you have begun the session you will not be able to pause, however you will be able to ask the researcher to stop the procedure entirely. The task and EEG recording will take 30 minutes to complete. To record high-quality data, we will ask you to remain as still and relaxed as possible during the task.</p><p>During the task, we will also record your eye movements using an eye-tracker. Eye-tracking is a non-invasive method that uses an infrared camera to monitor where you are looking and measure your pupil size. Before the task begins, you will complete a brief calibration procedure by following a dot moving across the screen. The system is completely painless and does not involve any contact with your eyes.</p><p>Following the task, we will remove all EEG equipment from you, and you will have the opportunity to wash or wipe the gel off your head. We will then ask you to complete a short questionnaire. The questionnaire will be completed on a laptop and will take no longer than 5 minutes to complete. The questionnaires include questions surrounding your attention (for example, ‘How often are you distracted by noise around you?’). Finally, we will debrief you and provide any relevant contact information. Please note that throughout the task you can stop and withdraw from the project, however as all data is anonymous after you have been debriefed and left the session, we will not be able to identify your data or remove it from the study.</p><p>The entire experimental session will take no longer than 1.5 hours. You will be in a testing booth within the lab. The student experimenter will be positioned directly outside the booth and will monitor you throughout the experiment.</p><li><p>Are there any disadvantages in taking part?</p></li><p>Flickering stimuli may cause strain or discomfort, due to the nature of the task the breaks are short (30 seconds). You will be able to stop the experiment at any point if you do not wish to continue by letting your researcher know. The session will be stopped, and all EEG equipment will be removed.</p>
+  </div>
+</details>
+<details id="section-2623654a-20ac-4cc2-a28e-6a0636c437d1">
+  <summary>Are there any benefits in taking part?</summary>
+  <div class="section-content">
+    <p>You will receive 4 SONA points for taking part. It is hoped that this experiment will contribute to our understanding of sustained visual attention and neural markers of attention.</p><li><p>What data will be collected and what will happen to this?</p></li><p>The information you give us, or that we collect from you, from which you can be identified (e.g. from identifies such as your name, date of birth, audio recording etc.) is known as <strong>personal </strong><strong>data</strong>.</p><p>Taking part in this project, personal data will include:</p><li><p>A record of consent (which will include your name)</p></li><li><p>Project data (accuracy, brain activity (EEG) recording, reaction time and questionnaire responses) – we will use a code so that you cannot be directly identified from the data and no identifying information (name, contact information) will be linked to this data.</p></li><p>After the experiment we will keep your data to run relevant analysis. All project data will be stored securely at LJMU for the duration of the project. Signed consent forms will be secured securely at LJMU for three years after publication or public release of work.</p><li><p>What are your choices about how your data will be used?</p></li><li><p>You can stop being part of the project at any time, without giving a reason, but we may not be able to remove the data after it has been anonymised.</p></li><li><p>Data can be withdrawn until the end of the experimental session in the lab without giving a reason. All the data collected will be withdrawn from the project, and no further data will be collected, and all procedures will end.</p></li>
+  </div>
+</details>
+<details id="section-94a60044-7295-4b84-94a3-8b301ee4aa3a">
+  <summary>Will the project be published? Could I be identified from any publications or other outputs?</summary>
+  <div class="section-content">
+    <p>The findings from the project will be written up for two postgraduate dissertations. We will write our reports so that nobody can work out that you have taken part in the project.</p>
+  </div>
+</details>
+<details id="section-a1596d82-86a0-4a2c-aa2c-88de5172c60c">
+  <summary>Data Protection</summary>
+  <div class="section-content">
+    <p>Liverpool John Moores University is the data controller with respect to your personal data and as such will determine how your personal data is used in the project. The University will process your personal data for the purpose of the project outlined above. Research/evaluation is a task that is performed in the public interest. Further information about your rights with respect to your personal data is available from the LJMU <u>Privacy</u><u> </u><u>Notice</u><u> </u><u>for</u><u> </u><u>Research</u><u> </u><u>Participants</u> (https://www.ljmu.ac.uk/legal/privacy-notice-and-cookies/external-stakeholders-privacy-policy/research-participants-privacy-notice). The LJMU Data Protection Officer can be contacted via email: <u>DPO@ljmu.ac.uk</u></p>
+  </div>
+</details>
+<details id="section-87417a1f-35a3-4526-817e-b3d519146688">
+  <summary>Who has reviewed this project?</summary>
+  <div class="section-content">
+    <p>This project has received a favourable ethics opinion from an LJMU Research Ethics Committee.</p>
+  </div>
+</details>
+<details id="section-ca6b6709-1942-4408-aedc-fc7dded39ed2">
+  <summary>Who do I contact if I have a concern about the project or I wish to complain?</summary>
+  <div class="section-content">
+    <p>If you have a concern about any aspect of this project, please contact Dr Nika Adamian at <u>n.adamian@ljmu.ac.uk</u> and we will do our best to answer your query. You should expect a reply within 10 working days. If you remain unhappy or wish to make a formal complaint, please contact the Chair of the Research Ethics Committee at Liverpool John Moores University, who will seek to resolve the matter as soon as possible:</p><p>Chair, Liverpool John Moores University Research Ethics Committee; Email: <u>FullReviewUREC@ljmu.ac.uk</u>; Tel: 0151 231 2121; Research Innovation Services, Liverpool John Moores University, Exchange Station, Liverpool L2 2QP</p><li><p><strong>Payments, reimbursement of expenses or any other benefit or incentive for taking part</strong><strong> </strong>You will receive 4 SONA points for taking part. Your contact details will not be recorded with the project data collected from you. Participants recruited from SONA will also receive 4 credit points.</p></li>
+  </div>
+</details>
+<details id="section-3bdfeca4-433a-4afa-b4c9-0b6810f85493">
+  <summary>Further information and contact details</summary>
+  <div class="section-content">
+    <p>If you would like to discuss the research with someone beforehand (or if you have questions afterwards, please contact:</p><p>Principal Investigators:</p><p>Joe Connolly, LJMU postgraduate student</p><p>LJMU Email address: <u>J.Connolly@2023.ljmu.ac.uk</u> LJMU School/faculty: School of Psychology</p><p>LJMU Central telephone number: 0151 231 2121 Supervisors:</p><p>Dr Nika Adamian</p><p>Supervisor’s LJMU Email address: <u>N.Adamian@ljmu.ac.uk</u></p><p>Please consider retaining a copy of this information sheet for your future reference</p>
+  </div>
+</details>
+
+<footer>
+  <p>
+    Participant Information Version  ·
+    Date: 14/12/2026 ·
+    Liverpool John Moores University
+  </p>
+  <p><strong>Research Ethics Committee Reference:</strong> </p>
+</footer>
+
+</main>
+
+
+<script>
+(function () {
+  const details = Array.from(document.querySelectorAll("details"));
+  let previouslyClosed = [];
+
+  window.addEventListener("beforeprint", () => {
+    previouslyClosed = [];
+    details.forEach(d => {
+      if (!d.open) {
+        previouslyClosed.push(d);
+        d.open = true;
+      }
+    });
+  });
+
+  window.addEventListener("afterprint", () => {
+    previouslyClosed.forEach(d => d.open = false);
+  });
+})();
+</script>
+
+
+<script>
+(function () {
+  function openTargetFromHash() {
+    const id = location.hash.slice(1);
+    if (!id) return;
+
+    const el = document.getElementById(id);
+    if (el && el.tagName === "DETAILS") {
+      el.open = true;
+      el.scrollIntoView({ block: "start" });
+    }
+  }
+
+  window.addEventListener("DOMContentLoaded", openTargetFromHash);
+  window.addEventListener("hashchange", openTargetFromHash);
+})();
+</script>
+
+
+
+</body>
+</html>
